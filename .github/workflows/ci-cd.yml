@@ -2,8 +2,7 @@ name: Orderlab CI-CD
 on:
   push: {branches: [main]}
   pull_request: {branches: [main]}
-permissions:
-  contents: {contents: read}  # 최소권한
+permissions: {contents: read}   # 최소권한
 
 jobs:
   lint:
