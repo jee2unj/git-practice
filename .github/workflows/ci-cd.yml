@@ -43,7 +43,7 @@ jobs:
           if-no-files-found: ignore
 
   deploy:
-    if: github.event_name == "push"
+    if: github.event_name == 'push'
     needs: lint, test    # CI 성공시 실행
     runs-on: ubuntu-latest
     permissions: 
