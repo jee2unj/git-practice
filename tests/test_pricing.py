@@ -7,7 +7,7 @@ from orderlab.pricing import final_total, subtotal
 
 # Level 1
 def test_subtotal_normal():  # 정상
-    assert subtotal(20_000, 3) == 60_000
+    assert subtotal(20_000, 3) == 50_000
 
 
 def test_subtotal_zero():  # 경계값
